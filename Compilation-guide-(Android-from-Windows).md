@@ -8,7 +8,7 @@ Android NDK
 
 Specific project dependencies:
 * **The ant tool**
-* **Cygwin** (base settings to just interpret Bash Script) // Might I will check improve the script
+* **Cygwin** (base settings to just interpret Bash Script)
 * **Git**
 
 Setting up enviroment on Windows
