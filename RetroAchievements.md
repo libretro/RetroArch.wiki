@@ -1,6 +1,6 @@
 # libretro cores compatibility with RetroAchievements
 
-This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, updated your RetroArch to get the latest (2016/November/05) fixes on the RetroAchievements feature.
+This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, updated your RetroArch to get the latest (05-November-2016) fixes on the RetroAchievements feature.
 
 - [NES](#nes)
   - [QuickNES](#quicknes)
