@@ -34,17 +34,7 @@ The QuickNES seems to be the NES core with the best compatibility. No problems r
 
 ### FCEUmm
 
-There are some know achievements that aren't working with FCEUmm and are working fine with QuickNES. Here is a short list:
-
-**Metroid** (all of them are item pickup cheevos)
-- http://retroachievements.org/Achievement/3515
-- http://retroachievements.org/Achievement/3518
-- http://retroachievements.org/Achievement/3511
-- http://retroachievements.org/Achievement/3507
-- http://retroachievements.org/Achievement/3509
-
-**Super Mario Bros 3**
-- http://retroachievements.org/Achievement/4622
+There are a few known achievements that aren't working with FCEUmm and are working fine with QuickNES.
 
 
 ### Nestopia
