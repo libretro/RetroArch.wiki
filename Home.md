@@ -29,3 +29,4 @@ Here you can find information about RetroArch, FAQs, compilation guides, etc ...
 [[Overlay image configuration]]<br/>
 [[KMS mode]] (Linux only)<br/>
 [[Input drivers in Linux without Xorg]] (Linux only)<br/>
+[[RetroAchievements]]
