@@ -35,6 +35,7 @@ The QuickNES seems to be the NES core with the best compatibility. No problems r
 ### FCEUmm
 
 There are a few known achievements that aren't working with FCEUmm and are working fine with QuickNES.
+
     The following are known to have compatibility issues:
     Metroid  - Requires QuickNES
 
