@@ -28,7 +28,7 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 
 ## Recommended cores
 
-- **NES**: QuickNES (there's a [known issue](https://github.com/libretro/RetroArch/issues/3973) with QuickNES on Android; in the impossibility of using QuickNES, it is recommended to use FCEUmm).
+- **NES**: QuickNES (there's a [known issue](https://github.com/libretro/RetroArch/issues/3973) with QuickNES on Android; in the impossibility of using QuickNES, it is recommended to use [FCEUmm](#fceumm)).
 - **Mega Drive / Genesis**: picodrive
 - **SNES**: Snes9x 2010
 - **Game Boy / Game Boy Color**: gambatte
