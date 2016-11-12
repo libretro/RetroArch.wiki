@@ -2,6 +2,7 @@
 
 This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, update your RetroArch to get the latest (05-November-2016) fixes on the RetroAchievements feature.
 
+- [Recommended cores](#recommended-cores)
 - [NES](#nes)
   - [QuickNES](#quicknes)
   - [FCEUmm](#fceumm)
@@ -25,6 +26,16 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
   - [Beetle PCE Fast](#beetle-pce-fast)
 
 
+## Recommended cores
+
+- **NES**: QuickNES
+- **Mega Drive / Genesis**: picodrive
+- **SNES**: Snes9x 2010
+- **Game Boy / Game Boy Color**: gambatte
+- **Game Boy Advance**: mGBA
+- **PC Engine**: Beetle PCE Fast
+
+
 ## NES
 
 ### QuickNES
@@ -34,10 +45,7 @@ The QuickNES seems to be the NES core with the best compatibility. No problems r
 
 ### FCEUmm
 
-There are a few known achievements that aren't working with FCEUmm and are working fine with QuickNES.
-
-    The following are known to have compatibility issues:
-    Metroid  - Requires QuickNES
+There are a few known achievements that aren't working with FCEUmm (e.g.: pickup items in Metroid, Goomba Massacre in Super Mario Bros 3).
 
 
 ### Nestopia
