@@ -1,6 +1,6 @@
 # libretro cores compatibility with RetroAchievements
 
-This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, updated your RetroArch to get the latest (05-November-2016) fixes on the RetroAchievements feature.
+This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, update your RetroArch to get the latest (05-November-2016) fixes on the RetroAchievements feature.
 
 - [NES](#nes)
   - [QuickNES](#quicknes)
@@ -35,6 +35,8 @@ The QuickNES seems to be the NES core with the best compatibility. No problems r
 ### FCEUmm
 
 There are a few known achievements that aren't working with FCEUmm and are working fine with QuickNES.
+    The following are known to have compatibility issues:
+    Metroid  - Requires QuickNES
 
 
 ### Nestopia
@@ -89,7 +91,7 @@ Received a fix on 12-November-2016 and then seems to be working fine.
 
 ### mGBA
 
-Although mGBA can play Game Boy/Game Boy Color ROMs, it does **NOT** suport cheevos for these systems (only for Game Boy Advance).
+Although mGBA can play Game Boy/Game Boy Color ROMs, it does **NOT** support cheevos for these systems (only for Game Boy Advance).
 
 
 ## Game Boy Advance
