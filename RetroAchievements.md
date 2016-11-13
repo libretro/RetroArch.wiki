@@ -28,11 +28,11 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 
 ## Recommended cores
 
-- **NES**: QuickNES (there's a [known issue](https://github.com/libretro/RetroArch/issues/3973) with QuickNES on Android; in the impossibility of using QuickNES, it is recommended to use [FCEUmm](#fceumm)).
+- **NES**: QuickNES
 - **Mega Drive / Genesis**: picodrive
 - **SNES**: Snes9x 2010
 - **Game Boy / Game Boy Color**: gambatte
-- **Game Boy Advance**: mGBA
+- **Game Boy Advance**: mGBA and VBA-M
 - **PC Engine**: Beetle PCE Fast
 
 
@@ -41,6 +41,8 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 ### QuickNES
 
 The QuickNES seems to be the NES core with the best compatibility. No problems related to RetroAchievements were found in this core after the 05-Nov-2016 fixes.
+
+**NOTE**: There's a [known issue](https://github.com/libretro/RetroArch/issues/3973) with QuickNES on Android (not related to RetroAchievements); in the impossibility of using QuickNES, it is recommended to use [FCEUmm](#fceumm)).
 
 
 ### FCEUmm
