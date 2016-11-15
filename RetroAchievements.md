@@ -72,7 +72,7 @@ Untested.
 ### Snes9x 2010
 *(previously called SNES9x Next)*
 
-Seems to be working fine, but needs more tests after the 05-Nov-2016 fixes.
+Seems to be working fine, but needs more tests after the 14-Nov-2016 RetroArch fix.
 
 
 ### Snes9x 2005
@@ -97,7 +97,7 @@ Untested.
 
 ### gambatte
 
-Received a fix on 12-November-2016 and then seems to be working fine.
+The core received a fix on 12-November-2016 and then seems to be working fine.
 
 
 ### mGBA
