@@ -1,6 +1,6 @@
 # libretro cores compatibility with RetroAchievements
 
-This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, update your RetroArch to get the latest (05-November-2016) fixes on the RetroAchievements feature.
+This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, update your RetroArch to get the latest (14-November-2016) fixes on the RetroAchievements feature.
 
 - [Recommended cores](#recommended-cores)
 - [NES](#nes)
