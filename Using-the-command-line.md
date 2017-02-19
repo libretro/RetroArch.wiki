@@ -44,7 +44,7 @@ Use it. You'll probably discover some features you didn't think about.
             $HOME/.config/retroarch/retroarch.cfg,
             and $HOME/.retroarch.cfg.
         --appendconfig: Extra config files are loaded in, and take priority over config selected in -c (or default).
-            Multiple configs are delimited by ','.
+            Multiple configs are delimited by '|'.
         -L/--libretro: Path to libretro implementation. Overrides any config setting.
         -g/--gameboy: Path to Gameboy ROM. Load SuperGameBoy as the regular rom.
         -b/--bsx: Path to BSX rom. Load BSX BIOS as the regular rom.
