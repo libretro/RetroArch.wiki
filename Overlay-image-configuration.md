@@ -121,7 +121,7 @@ will trigger both left and up at same time.
 To build some kind of menu system, one would need the ability for `overlay_next` to refer to any overlay.
 To do this, two extra things must be configured:
 
-    overlay2_overlay = "some_overlay.png"
+    overlay2_overlay = some_overlay.png
     overlay2_name = "overview_overlay" # A name which can be referred to. Must be set if it is to be refered to.
 
     overlay0_desc0 = "overlay_next,200,180,radial,40,40"
