@@ -90,7 +90,7 @@ Untested.
 ### Snes9x
 *(from [this repository](https://github.com/libretro/snes9x))*
 
-Untested.
+Works. (tested with latest snes9x core with retroarch commit f21bb4d0d).
 
 
 ## Game Boy/Game Boy Color
