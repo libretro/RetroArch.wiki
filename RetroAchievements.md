@@ -52,7 +52,7 @@ There are a few known achievements that aren't working with FCEUmm (e.g.: pickup
 
 ### Nestopia
 
-Untested.
+Nestopia UE does not work yet as of 2017-04-16 with the latest Nestopia from the core selector (1.48-WIP 752e695)
 
 
 ## MegaDrive/Genesis
