@@ -1,6 +1,6 @@
 # libretro cores compatibility with RetroAchievements
 
-This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, update your RetroArch to get the latest (14-November-2016) fixes on the RetroAchievements feature.
+This is an attempt to make a compatibility list of libretro cores and RetroAchievements. If you want to contribute, please, update your RetroArch and cores to get the latest fixes on the RetroAchievements feature.
 
 - [Recommended cores](#recommended-cores)
 - [NES](#nes)
@@ -24,6 +24,8 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
   - [VBA-M](#vba-m)
 - [PC Engine](#pc-engine)
   - [Beetle PCE Fast](#beetle-pce-fast)
+- [Master System](#master-system)
+  - [picodrive](#picodrive)
 
 
 ## Recommended cores
@@ -34,32 +36,35 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 - **Game Boy / Game Boy Color**: gambatte
 - **Game Boy Advance**: mGBA and VBA-M
 - **PC Engine**: Beetle PCE Fast
+- **Master System**: picodrive
 
 
 ## NES
 
 ### QuickNES
 
-The QuickNES seems to be the NES core with the best compatibility. No problems related to RetroAchievements were found in this core after the 05-Nov-2016 fixes.
+Works.
+
+The QuickNES seems to be the NES core with the best compatibility.
 
 **NOTE**: There's a [known issue](https://github.com/libretro/RetroArch/issues/3973) with QuickNES on Android (not related to RetroAchievements); in the impossibility of using QuickNES, it is recommended to use [FCEUmm](#fceumm)).
 
 
 ### FCEUmm
 
-There are a few known achievements that aren't working with FCEUmm (e.g.: pickup items in Metroid, Goomba Massacre in Super Mario Bros 3).
+Works in most cases. There are a few known achievements that aren't working with FCEUmm (e.g.: pickup items in Metroid, Goomba Massacre in Super Mario Bros 3). This [issue is already reported in FCEUmm issue tracker](https://github.com/libretro/libretro-fceumm/issues/52).
 
 
 ### Nestopia
 
-Nestopia UE does not work yet as of 2017-04-16 with the latest Nestopia from the core selector (1.48-WIP 752e695)
+Doesn't work.
 
 
 ## MegaDrive/Genesis
 
 ### picodrive
 
-No problems at all.
+Works.
 
 
 ### Genesis Plus GX
@@ -72,7 +77,7 @@ Untested.
 ### Snes9x 2010
 *(previously called SNES9x Next)*
 
-Seems to be working fine, but needs more tests after the 14-Nov-2016 RetroArch fix.
+Works.
 
 
 ### Snes9x 2005
@@ -90,14 +95,14 @@ Untested.
 ### Snes9x
 *(from [this repository](https://github.com/libretro/snes9x))*
 
-Works. (tested with latest snes9x core with retroarch commit f21bb4d0d).
+Works.
 
 
 ## Game Boy/Game Boy Color
 
 ### gambatte
 
-The core received a fix on 12-November-2016 and then seems to be working fine.
+Works.
 
 
 ### mGBA
@@ -109,7 +114,7 @@ Although mGBA can play Game Boy/Game Boy Color ROMs, it does **NOT** support che
 
 ### mGBA
 
-Seems to be working fine, but need more tests.
+Works.
 
 
 ### VBA next
@@ -129,4 +134,13 @@ Seems to be working fine, but need more tests.
 ### Beetle PCE Fast
 *(from [this repository](https://github.com/libretro/beetle-pce-fast-libretro))*
 
-Working fine.
+Works.
+
+
+## Master System
+
+In April 2017 RetroAchievements.org people started to add some cheevos for Sega Master System.
+
+### picodrive
+
+It seems to be working fine after the fix picodrive received in 18-April-2017.
