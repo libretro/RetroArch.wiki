@@ -29,6 +29,9 @@ First we configure how many overlays we use. Every overlay can have one overlay 
 
 The paths are relative to where the overlay config is loaded from. If the path is absolute, absolute paths will be used. On Unix-like systems `~/` is recognized as `$HOME/`.
 
+**Note:** if using filenames (for overlays or or .cfg files) that contain spaces you must use double quotation marks. 
+Example: overlay1_overlay = "my overlay img1.png"
+
 ### Screen placement
 
 By default, the overlay image will be stretched out to fill the whole game image.
