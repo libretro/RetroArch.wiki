@@ -69,7 +69,7 @@ Works.
 
 ### Genesis Plus GX
 
-Untested.
+Works.
 
 
 ## SNES
