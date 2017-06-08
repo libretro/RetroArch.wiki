@@ -26,7 +26,7 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
   - [Beetle PCE Fast](#beetle-pce-fast)
 - [Master System](#master-system)
   - [picodrive](#picodrive)
-
+  - [Genesis Plus GX](#genesis-plus-gx)
 
 ## Recommended cores
 
@@ -144,3 +144,8 @@ In April 2017 RetroAchievements.org people started to add some cheevos for Sega 
 ### picodrive
 
 It seems to be working fine after the fix picodrive received in 18-April-2017.
+
+
+### Genesis Plus GX
+
+Works.
