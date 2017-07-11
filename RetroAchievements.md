@@ -27,6 +27,9 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 - [Master System](#master-system)
   - [picodrive](#picodrive)
   - [Genesis Plus GX](#genesis-plus-gx)
+- [Nintendo 64](#nintendo-64)
+  - [Mupen 64 plus](#mupen-64-plus)
+  - [Parallel N64](#parallel-n64)
 
 ## Recommended cores
 
@@ -37,6 +40,7 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 - **Game Boy Advance**: mGBA and VBA-M
 - **PC Engine**: Beetle PCE Fast
 - **Master System**: picodrive
+- **Nintendo 64**: Mupen 64 plus
 
 
 ## NES
@@ -149,3 +153,17 @@ It seems to be working fine after the fix picodrive received in 18-April-2017.
 ### Genesis Plus GX
 
 Works.
+
+
+## Nintendo 64
+
+In April 2017 RetroAchievements.org people started to add some cheevos for Nintendo 64.
+
+### Mupen 64 plus
+
+This core got a fix in 8-July-2017 and seems to be working fine with cheevos.
+
+
+### Parallel N64
+
+This core got a fix in 8-July-2017 and seems to be working fine with cheevos.
