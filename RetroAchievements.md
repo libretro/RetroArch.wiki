@@ -40,7 +40,7 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 - **Game Boy Advance**: mGBA and VBA-M
 - **PC Engine**: Beetle PCE Fast
 - **Master System**: picodrive
-- **Nintendo 64**: Mupen 64 plus
+- **Nintendo 64**: Mupen 64 plus and Parallel N64
 
 
 ## NES
