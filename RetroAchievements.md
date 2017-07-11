@@ -34,12 +34,12 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 ## Recommended cores
 
 - **NES**: QuickNES
-- **Mega Drive / Genesis**: picodrive
+- **Mega Drive / Genesis**: picodrive and Genesis Plus GX
 - **SNES**: Snes9x 2010
 - **Game Boy / Game Boy Color**: gambatte
 - **Game Boy Advance**: mGBA and VBA-M
 - **PC Engine**: Beetle PCE Fast
-- **Master System**: picodrive
+- **Master System**: picodrive and Genesis Plus GX
 - **Nintendo 64**: Mupen 64 plus and Parallel N64
 
 
