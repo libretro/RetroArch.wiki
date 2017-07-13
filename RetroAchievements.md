@@ -45,7 +45,7 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 
 ## NES
 
-### QuickNES
+### FCEUmm and QuickNES
 
 Works.
 
@@ -57,6 +57,7 @@ The QuickNES seems to be the NES core with the best compatibility.
 ### FCEUmm
 
 Works in most cases. There are a few known achievements that aren't working with FCEUmm (e.g.: pickup items in Metroid, Goomba Massacre in Super Mario Bros 3). This [issue is already reported in FCEUmm issue tracker](https://github.com/libretro/libretro-fceumm/issues/52).
+Update: issue 52 was fixed: https://github.com/libretro/libretro-fceumm/pull/118
 
 
 ### Nestopia
