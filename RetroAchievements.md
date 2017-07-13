@@ -33,7 +33,7 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 
 ## Recommended cores
 
-- **NES**: QuickNES
+- **NES**: FCEUmm and QuickNES
 - **Mega Drive / Genesis**: picodrive and Genesis Plus GX
 - **SNES**: Snes9x 2010
 - **Game Boy / Game Boy Color**: gambatte
@@ -45,7 +45,7 @@ This is an attempt to make a compatibility list of libretro cores and RetroAchie
 
 ## NES
 
-### FCEUmm and QuickNES
+### QuickNES
 
 Works.
 
