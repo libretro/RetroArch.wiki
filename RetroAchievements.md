@@ -84,19 +84,19 @@ Works.
 ## SNES
 
 ### Snes9x 2010
-*(previously called SNES9x Next)*
+*(previously called SNES9x Next, from [this repository](https://github.com/libretro/snes9x2010))*
 
 Works.
 
 
 ### Snes9x 2005
-*(previously called CAT SFC)*
+*(previously called CAT SFC, from [this repository](https://github.com/libretro/snes9x2005))*
 
 Untested.
 
 
 ### Snes9x 2002
-*(previously called PocketSNES)*
+*(previously called PocketSNES, from [this repository](https://github.com/libretro/snes9x2002))*
 
 Works.
 
@@ -110,11 +110,13 @@ Partially Supported
 ## Game Boy/Game Boy Color
 
 ### gambatte
+*(from [this repository](https://github.com/libretro/gambatte-libretro))*
 
 Works.
 
 
 ### mGBA
+*(from [this repository](https://github.com/libretro/mgba))*
 
 Although mGBA can play Game Boy/Game Boy Color ROMs, it does **NOT** support cheevos for these systems (only for Game Boy Advance).
 
@@ -122,11 +124,13 @@ Although mGBA can play Game Boy/Game Boy Color ROMs, it does **NOT** support che
 ## Game Boy Advance
 
 ### mGBA
+*(from [this repository](https://github.com/libretro/mgba))*
 
 Works.
 
 
 ### VBA next
+*(from [this repository](https://github.com/libretro/vba-next))*
 
 Doesn't work OK.
 
@@ -134,6 +138,7 @@ Doesn't work OK.
 
 
 ### VBA-M
+*(from [this repository](https://github.com/libretro/vbam-libretro))*
 
 Seems to be working fine, but need more tests.
 
@@ -151,11 +156,13 @@ Works.
 In April 2017 RetroAchievements.org people started to add some cheevos for Sega Master System.
 
 ### picodrive
+*(from [this repository](https://github.com/libretro/picodrive))*
 
 It seems to be working fine after the fix picodrive received in 18-April-2017.
 
 
 ### Genesis Plus GX
+*(from [this repository](https://github.com/libretro/Genesis-Plus-GX))*
 
 Works.
 
@@ -165,10 +172,12 @@ Works.
 In April 2017 RetroAchievements.org people started to add some cheevos for Nintendo 64.
 
 ### Mupen 64 plus
+*(from [this repository](https://github.com/libretro/mupen64plus-libretro))*
 
 This core got a fix in 8-July-2017 and seems to be working fine with cheevos.
 
 
 ### Parallel N64
+*(from [this repository](https://github.com/libretro/parallel-n64))*
 
 This core got a fix in 8-July-2017 and seems to be working fine with cheevos.
