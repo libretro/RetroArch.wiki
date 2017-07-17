@@ -100,7 +100,7 @@ Works.
 ### Snes9x
 *(from [this repository](https://github.com/libretro/snes9x))*
 
-Works.
+Partially Supported 
 
 
 ## Game Boy/Game Boy Color
