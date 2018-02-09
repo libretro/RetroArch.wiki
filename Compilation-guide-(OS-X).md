@@ -1,1 +1,1 @@
-[Moved here](https://bot.libretro.com/docs/compilation/osx/)
+[Moved here](https://docs.libretro.com/)
