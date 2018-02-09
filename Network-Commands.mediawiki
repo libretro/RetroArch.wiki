@@ -1,1 +1,1 @@
-This doc is now part of [https://github.com/libretro/docs libretro-docs] and is published here: https://buildbot.libretro.com/docs/
+This doc is now part of [https://github.com/libretro/docs libretro-docs] and is published here: https://docs.libretro.com/
