@@ -1,1 +1,0 @@
-This documentation has been moved to [https://github.com/libretro/docs libretro-docs] and can be viewed at this location: https://docs.libretro.com/
