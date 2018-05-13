@@ -1,1 +1,0 @@
-[Moved here](https://docs.libretro.com/)
