@@ -1,1 +1,0 @@
-The command line interface (CLI) docs are now part of the libretro docs repository: https://docs.libretro.com/guides/cli-intro/
