@@ -1,1 +1,0 @@
-**[Libretro Documentation](https://docs.libretro.com/):** [User Guide](https://docs.libretro.com/guides/install-windows/) / [Developers' Guide](https://docs.libretro.com/development/libretro-overview/)
